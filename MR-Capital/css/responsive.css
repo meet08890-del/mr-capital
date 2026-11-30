@@ -1,0 +1,76 @@
+/* =========================================================
+   MR Capital – Responsive Stylesheet
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .card-grid.four { grid-template-columns: repeat(2, 1fr); }
+  .highlight-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-brand { grid-column: span 3; }
+}
+
+@media (max-width: 900px) {
+  .hero-inner,
+  .intro-grid,
+  .training-intro,
+  .about-grid,
+  .form-section,
+  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+
+  .hero { padding: 60px 0 70px; }
+  .hero-visual > img:first-child { height: 340px; }
+  .hero-img-small { width: 150px; height: 150px; bottom: -20px; left: -10px; }
+
+  .about-grid.reverse .about-image { order: 0; }
+
+  .main-nav {
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    background: var(--white);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 16px 4%;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 24px rgba(74, 50, 32, 0.08);
+    display: none;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav ul { flex-direction: column; gap: 2px; }
+  .main-nav ul a { padding: 12px 14px; font-size: 1rem; }
+  .nav-cta { margin-top: 12px; text-align: center; }
+  .nav-toggle { display: flex; }
+
+  .course-grid { grid-template-columns: 1fr; }
+  .card-grid.three { grid-template-columns: repeat(2, 1fr); }
+  .two-col { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .section { padding: 56px 0; }
+  .card-grid.three,
+  .card-grid.four,
+  .highlight-grid,
+  .gallery-grid,
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-brand { grid-column: span 1; }
+
+  .gallery-item-tall { grid-row: span 1; }
+  .gallery-item-tall img { height: 240px; }
+
+  .form-row { grid-template-columns: 1fr; }
+  .form-card { padding: 26px 20px; }
+
+  .hero-actions .btn { width: 100%; text-align: center; }
+  .hero-visual > img:first-child { height: 280px; }
+  .hero-img-small { display: none; }
+
+  .intro-image img,
+  .training-intro-img img,
+  .about-image img { height: 280px; }
+
+  .logo-text { font-size: 1.15rem; }
+  .logo-mark { width: 38px; height: 38px; font-size: 0.95rem; }
+}

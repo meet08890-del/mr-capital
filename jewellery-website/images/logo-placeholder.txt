@@ -1,0 +1,37 @@
+# MR Capital - Logo Placeholder
+
+This file is a placeholder for the MR Capital logo.
+
+## Logo Requirements
+
+- **Format**: PNG with transparent background
+- **Size**: 200x200px (square)
+- **Colors**: Gold (#D4AF37) on transparent or white background
+- **Style**: Elegant, luxury, minimal
+
+## Suggested Logo Design
+
+The logo should feature:
+- A diamond or gem icon
+- The word "MR Capital" in elegant serif font
+- Gold color scheme
+- Clean, modern design
+
+## How to Add Logo
+
+1. Create your logo in a design tool (Photoshop, Illustrator, etc.)
+2. Export as PNG with transparent background
+3. Save as `images/logo.png`
+4. Update the navbar brand in all HTML files:
+
+```html
+<a class="navbar-brand" href="index.html">
+    <img src="images/logo.png" alt="MR Capital" height="40">
+</a>
+```
+
+## Current Implementation
+
+Currently, the logo is displayed using a Bootstrap icon (`bi-gem`) with the text "MR Capital". This provides a clean, professional look without requiring an image file.
+
+To replace with an actual logo image, update the navbar brand section in all HTML files.
